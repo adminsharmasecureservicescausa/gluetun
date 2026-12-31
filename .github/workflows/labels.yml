@@ -1,10 +1,5 @@
 name: labels
-on:
-  push:
-    branches: [master]
-    paths:
-      - .github/labels.yml
-      - .github/workflows/labels.yml
+on: workflow_dispatch
 jobs:
   labeler:
     runs-on: ubuntu-latest
